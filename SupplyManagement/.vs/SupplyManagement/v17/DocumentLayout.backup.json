@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "K:\\Supply-Management\\SupplyManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Logic.cs",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\Logic.cs",
+              "RelativeDocumentMoniker": "Logic.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\Logic.cs",
+              "RelativeToolTip": "Logic.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:51:25.24Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListSP.cs",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs",
+              "RelativeDocumentMoniker": "ListSP.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs*",
+              "RelativeToolTip": "ListSP.cs*",
+              "ViewState": "AgIAADAAAAAAAAAAAAAswBkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:15:18.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:58:06.733Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListSP.cs [Design]",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs",
+              "RelativeDocumentMoniker": "ListSP.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs [Design]*",
+              "RelativeToolTip": "ListSP.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:19:23.206Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
