@@ -3,20 +3,44 @@
   "WorkspaceRootPath": "K:\\Supply-Management\\SupplyManagement\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\hoadonxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:hoadonxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\hoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:hoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|K:\\Supply-Management\\SupplyManagement\\hoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:hoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\hoadonxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:hoadonxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|K:\\Supply-Management\\SupplyManagement\\lognhapxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:lognhapxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\lognhapxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:lognhapxuat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|k:\\supply-management\\supplymanagement\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|K:\\Supply-Management\\SupplyManagement\\listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98FC671C-017C-4D0C-BB8B-379A797809FF}|SupplyManagement.csproj|solutionrelative:listsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,22 +50,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Logic.cs",
-              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\Logic.cs",
-              "RelativeDocumentMoniker": "Logic.cs",
-              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\Logic.cs",
-              "RelativeToolTip": "Logic.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T08:51:25.24Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
@@ -64,39 +74,127 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ListSP.cs",
-              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs",
-              "RelativeDocumentMoniker": "ListSP.cs",
-              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs*",
-              "RelativeToolTip": "ListSP.cs*",
-              "ViewState": "AgIAADAAAAAAAAAAAAAswBkAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAlwFYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T08:15:18.701Z",
+              "WhenOpened": "2025-12-10T04:54:19.692Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "K:\\Supply-Management\\SupplyManagement\\Form1.cs [Design]",
               "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T08:58:06.733Z",
+              "WhenOpened": "2025-12-10T04:54:16.993Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "HoaDonNhap.cs",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\HoaDonNhap.cs",
+              "RelativeDocumentMoniker": "HoaDonNhap.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\HoaDonNhap.cs",
+              "RelativeToolTip": "HoaDonNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:53:56.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HoaDonXuat.cs",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\HoaDonXuat.cs",
+              "RelativeDocumentMoniker": "HoaDonXuat.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\HoaDonXuat.cs",
+              "RelativeToolTip": "HoaDonXuat.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAlwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:47:37.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HoaDonXuat.cs [Design]",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\HoaDonXuat.cs",
+              "RelativeDocumentMoniker": "HoaDonXuat.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\HoaDonXuat.cs [Design]",
+              "RelativeToolTip": "HoaDonXuat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:44:17.569Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HoaDonNhap.cs [Design]",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\HoaDonNhap.cs",
+              "RelativeDocumentMoniker": "HoaDonNhap.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\HoaDonNhap.cs [Design]",
+              "RelativeToolTip": "HoaDonNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:40:52.495Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Logic.cs",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\Logic.cs",
+              "RelativeDocumentMoniker": "Logic.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\Logic.cs",
+              "RelativeToolTip": "Logic.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAgwFUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:05:07.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "ListSP.cs [Design]",
               "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs",
               "RelativeDocumentMoniker": "ListSP.cs",
-              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs [Design]*",
-              "RelativeToolTip": "ListSP.cs [Design]*",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\ListSP.cs [Design]",
+              "RelativeToolTip": "ListSP.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T08:19:23.206Z",
+              "WhenOpened": "2025-12-10T03:34:56.647Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LogNhapXuat.cs",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\LogNhapXuat.cs",
+              "RelativeDocumentMoniker": "LogNhapXuat.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\LogNhapXuat.cs",
+              "RelativeToolTip": "LogNhapXuat.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAEwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T03:18:30.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogNhapXuat.cs [Design]",
+              "DocumentMoniker": "K:\\Supply-Management\\SupplyManagement\\LogNhapXuat.cs",
+              "RelativeDocumentMoniker": "LogNhapXuat.cs",
+              "ToolTip": "K:\\Supply-Management\\SupplyManagement\\LogNhapXuat.cs [Design]",
+              "RelativeToolTip": "LogNhapXuat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T02:29:59.347Z",
               "EditorCaption": " [Design]"
             }
           ]

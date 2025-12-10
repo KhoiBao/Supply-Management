@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SupplyManagement")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31edf33461f5727ed9d0482ad87819e9b17b33e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("SupplyManagement")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SupplyManagement")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

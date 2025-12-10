@@ -29,35 +29,51 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
-            groupBox1 = new GroupBox();
+            btnExit = new Button();
+            btnLogNhap = new Button();
             btnSP = new Button();
+            button2 = new Button();
+            btnTaoHoaDon = new Button();
             ContentPanel = new Panel();
             panel1.SuspendLayout();
-            groupBox1.SuspendLayout();
             SuspendLayout();
             // 
             // panel1
             // 
-            panel1.Controls.Add(groupBox1);
+            panel1.Controls.Add(btnExit);
+            panel1.Controls.Add(btnLogNhap);
+            panel1.Controls.Add(btnSP);
+            panel1.Controls.Add(button2);
+            panel1.Controls.Add(btnTaoHoaDon);
             panel1.Dock = DockStyle.Left;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(169, 528);
+            panel1.Size = new Size(169, 613);
             panel1.TabIndex = 0;
             // 
-            // groupBox1
+            // btnExit
             // 
-            groupBox1.Controls.Add(btnSP);
-            groupBox1.Location = new Point(5, 3);
-            groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(161, 528);
-            groupBox1.TabIndex = 6;
-            groupBox1.TabStop = false;
-            groupBox1.Text = "Chức năng";
+            btnExit.Location = new Point(12, 541);
+            btnExit.Name = "btnExit";
+            btnExit.Size = new Size(140, 60);
+            btnExit.TabIndex = 4;
+            btnExit.Text = "Thoát";
+            btnExit.UseVisualStyleBackColor = true;
+            btnExit.Click += btnExit_Click;
+            // 
+            // btnLogNhap
+            // 
+            btnLogNhap.Location = new Point(30, 391);
+            btnLogNhap.Name = "btnLogNhap";
+            btnLogNhap.Size = new Size(101, 60);
+            btnLogNhap.TabIndex = 3;
+            btnLogNhap.Text = "Lịch sử nhập/ xuất hàng";
+            btnLogNhap.UseVisualStyleBackColor = true;
+            btnLogNhap.Click += btnLogNhap_Click;
             // 
             // btnSP
             // 
-            btnSP.Location = new Point(24, 56);
+            btnSP.Location = new Point(30, 51);
             btnSP.Name = "btnSP";
             btnSP.Size = new Size(101, 60);
             btnSP.TabIndex = 0;
@@ -65,24 +81,45 @@
             btnSP.UseVisualStyleBackColor = true;
             btnSP.Click += btnSP_Click_1;
             // 
+            // button2
+            // 
+            button2.Location = new Point(30, 265);
+            button2.Name = "button2";
+            button2.Size = new Size(101, 60);
+            button2.TabIndex = 2;
+            button2.Text = "Hóa đơn xuất";
+            button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
+            // 
+            // btnTaoHoaDon
+            // 
+            btnTaoHoaDon.Location = new Point(30, 156);
+            btnTaoHoaDon.Name = "btnTaoHoaDon";
+            btnTaoHoaDon.Size = new Size(101, 60);
+            btnTaoHoaDon.TabIndex = 1;
+            btnTaoHoaDon.Text = "Hóa đơn Nhập";
+            btnTaoHoaDon.UseVisualStyleBackColor = true;
+            btnTaoHoaDon.Click += btnTaoHoaDon_Click;
+            // 
             // ContentPanel
             // 
+            ContentPanel.BackColor = SystemColors.ActiveCaption;
+            ContentPanel.Dock = DockStyle.Fill;
             ContentPanel.Location = new Point(169, 0);
             ContentPanel.Name = "ContentPanel";
-            ContentPanel.Size = new Size(1083, 528);
+            ContentPanel.Size = new Size(1169, 613);
             ContentPanel.TabIndex = 1;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1257, 528);
+            ClientSize = new Size(1338, 613);
             Controls.Add(ContentPanel);
             Controls.Add(panel1);
             Name = "Form1";
             Text = "Form1";
             panel1.ResumeLayout(false);
-            groupBox1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -90,7 +127,11 @@
 
         private Panel panel1;
         private Panel ContentPanel;
-        private GroupBox groupBox1;
         private Button btnSP;
+        private Button btnLogNhap;
+        private Button button2;
+        private Button btnTaoHoaDon;
+        private Label lblWelcome;
+        private Button btnExit;
     }
 }

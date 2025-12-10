@@ -31,6 +31,8 @@ public partial class MiniStoreContext : DbContext
 
     public virtual DbSet<NHACUNGCAP> NHACUNGCAPs { get; set; }
 
+    public virtual DbSet<NHAPKHO_LOG> NHAPKHO_LOGs { get; set; }
+
     public virtual DbSet<OTP_LOG> OTP_LOGs { get; set; }
 
     public virtual DbSet<PHIEUTHANHTOAN> PHIEUTHANHTOANs { get; set; }
@@ -49,6 +51,8 @@ public partial class MiniStoreContext : DbContext
 
     public virtual DbSet<V_TONKHO> V_TONKHOs { get; set; }
 
+    public virtual DbSet<XUATKHO_LOG> XUATKHO_LOGs { get; set; }
+
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.
         => optionsBuilder.UseSqlServer("Server=LAPTOP-NHQJCKSI;Database=QL_SIEUTHIMINI_TIEMTAPHOA;Trusted_Connection=True;TrustServerCertificate=True");
@@ -57,7 +61,11 @@ public partial class MiniStoreContext : DbContext
     {
         modelBuilder.Entity<CHITIETHDBAN>(entity =>
         {
-            entity.ToTable("CHITIETHDBAN", tb => tb.HasTrigger("trg_Update_SoLuongBan"));
+            entity.ToTable("CHITIETHDBAN", tb =>
+                {
+                    tb.HasTrigger("trg_AutoLogXuatKho");
+                    tb.HasTrigger("trg_Update_SoLuongBan");
+                });
 
             entity.Property(e => e.THANHTIEN).HasComputedColumnSql("([SOLUONG]*[DONGIA])", true);
 
@@ -72,7 +80,11 @@ public partial class MiniStoreContext : DbContext
 
         modelBuilder.Entity<CHITIETHDNHAP>(entity =>
         {
-            entity.ToTable("CHITIETHDNHAP", tb => tb.HasTrigger("trg_Update_SoLuongNhap"));
+            entity.ToTable("CHITIETHDNHAP", tb =>
+                {
+                    tb.HasTrigger("trg_AutoLogNhapKho");
+                    tb.HasTrigger("trg_Update_SoLuongNhap");
+                });
 
             entity.Property(e => e.THANHTIENN).HasComputedColumnSql("([SOLUONGTN]*[DONGIANHAP])", true);
 
@@ -136,6 +148,13 @@ public partial class MiniStoreContext : DbContext
                 .HasConstraintName("FK_NHANVIEN_TAIKHOAN");
         });
 
+        modelBuilder.Entity<NHAPKHO_LOG>(entity =>
+        {
+            entity.HasKey(e => e.ID).HasName("PK__NHAPKHO___3214EC27AA93A153");
+
+            entity.Property(e => e.NGAYNHAP).HasDefaultValueSql("(getdate())");
+        });
+
         modelBuilder.Entity<OTP_LOG>(entity =>
         {
             entity.HasKey(e => e.ID).HasName("PK__OTP_LOG__3214EC27650CD725");
@@ -196,6 +215,13 @@ public partial class MiniStoreContext : DbContext
         modelBuilder.Entity<V_TONKHO>(entity =>
         {
             entity.ToView("V_TONKHO");
+        });
+
+        modelBuilder.Entity<XUATKHO_LOG>(entity =>
+        {
+            entity.HasKey(e => e.ID).HasName("PK__XUATKHO___3214EC27402ACB6C");
+
+            entity.Property(e => e.NGAYBAN).HasDefaultValueSql("(getdate())");
         });
 
         OnModelCreatingPartial(modelBuilder);

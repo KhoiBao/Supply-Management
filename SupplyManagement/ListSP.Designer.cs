@@ -43,6 +43,8 @@
             sOLUONGTONDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             vTONKHOBindingSource = new BindingSource(components);
             panel2 = new Panel();
+            btnTimKiem = new Button();
+            txtTimKiem = new TextBox();
             cboLoaiSP = new ComboBox();
             label6 = new Label();
             groupBox1 = new GroupBox();
@@ -51,7 +53,7 @@
             label4 = new Label();
             txtHetHan = new TextBox();
             label3 = new Label();
-            textBox1 = new TextBox();
+            txtCountSP = new TextBox();
             label2 = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvSP).BeginInit();
             ((System.ComponentModel.ISupportInitialize)vTONKHOBindingSource).BeginInit();
@@ -64,7 +66,7 @@
             dgvSP.AllowUserToAddRows = false;
             dgvSP.AllowUserToDeleteRows = false;
             dgvSP.AutoGenerateColumns = false;
-            dgvSP.BackgroundColor = SystemColors.Control;
+            dgvSP.BackgroundColor = SystemColors.Info;
             dgvSP.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvSP.Columns.AddRange(new DataGridViewColumn[] { mASPDataGridViewTextBoxColumn, mALOAIDataGridViewTextBoxColumn, tENSPDataGridViewTextBoxColumn, nSXDataGridViewTextBoxColumn, hSDDataGridViewTextBoxColumn, dVTDataGridViewTextBoxColumn, gIABANDataGridViewTextBoxColumn, mANCCDataGridViewTextBoxColumn, sOLUONGNHAPDataGridViewTextBoxColumn, sOLUONGBANDataGridViewTextBoxColumn, sOLUONGTONDataGridViewTextBoxColumn });
             dgvSP.DataSource = vTONKHOBindingSource;
@@ -158,6 +160,9 @@
             // 
             // panel2
             // 
+            panel2.BackColor = Color.LightCyan;
+            panel2.Controls.Add(btnTimKiem);
+            panel2.Controls.Add(txtTimKiem);
             panel2.Controls.Add(cboLoaiSP);
             panel2.Controls.Add(label6);
             panel2.Controls.Add(groupBox1);
@@ -167,10 +172,26 @@
             panel2.Size = new Size(1132, 165);
             panel2.TabIndex = 3;
             // 
+            // btnTimKiem
+            // 
+            btnTimKiem.Location = new Point(731, 130);
+            btnTimKiem.Name = "btnTimKiem";
+            btnTimKiem.Size = new Size(75, 23);
+            btnTimKiem.TabIndex = 17;
+            btnTimKiem.Text = "Tìm";
+            btnTimKiem.UseVisualStyleBackColor = true;
+            // 
+            // txtTimKiem
+            // 
+            txtTimKiem.Location = new Point(812, 131);
+            txtTimKiem.Name = "txtTimKiem";
+            txtTimKiem.Size = new Size(299, 23);
+            txtTimKiem.TabIndex = 16;
+            // 
             // cboLoaiSP
             // 
             cboLoaiSP.FormattingEnabled = true;
-            cboLoaiSP.Location = new Point(492, 125);
+            cboLoaiSP.Location = new Point(487, 130);
             cboLoaiSP.Name = "cboLoaiSP";
             cboLoaiSP.Size = new Size(189, 23);
             cboLoaiSP.TabIndex = 15;
@@ -178,7 +199,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(401, 133);
+            label6.Location = new Point(396, 133);
             label6.Name = "label6";
             label6.Size = new Size(85, 15);
             label6.TabIndex = 14;
@@ -191,7 +212,7 @@
             groupBox1.Controls.Add(label4);
             groupBox1.Controls.Add(txtHetHan);
             groupBox1.Controls.Add(label3);
-            groupBox1.Controls.Add(textBox1);
+            groupBox1.Controls.Add(txtCountSP);
             groupBox1.Controls.Add(label2);
             groupBox1.Location = new Point(6, 3);
             groupBox1.Name = "groupBox1";
@@ -207,6 +228,7 @@
             button1.TabIndex = 18;
             button1.Text = "Xem Danh Sách";
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // txtHetHang
             // 
@@ -219,9 +241,11 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(22, 125);
+            label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.Red;
+            label4.Location = new Point(117, 122);
             label4.Name = "label4";
-            label4.Size = new Size(56, 15);
+            label4.Size = new Size(58, 15);
             label4.TabIndex = 16;
             label4.Text = "Hết hàng";
             // 
@@ -236,26 +260,29 @@
             // label3
             // 
             label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.Red;
             label3.Location = new Point(22, 72);
             label3.Name = "label3";
-            label3.Size = new Size(153, 15);
+            label3.Size = new Size(157, 15);
             label3.TabIndex = 14;
             label3.Text = "Sản Phẩm Hết Hạn sử dụng";
             // 
-            // textBox1
+            // txtCountSP
             // 
-            textBox1.Location = new Point(181, 14);
-            textBox1.Name = "textBox1";
-            textBox1.ReadOnly = true;
-            textBox1.Size = new Size(100, 23);
-            textBox1.TabIndex = 13;
+            txtCountSP.Location = new Point(181, 14);
+            txtCountSP.Name = "txtCountSP";
+            txtCountSP.ReadOnly = true;
+            txtCountSP.Size = new Size(100, 23);
+            txtCountSP.TabIndex = 13;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(22, 22);
+            label2.Font = new Font("Segoe UI Black", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Location = new Point(75, 22);
             label2.Name = "label2";
-            label2.Size = new Size(91, 15);
+            label2.Size = new Size(100, 15);
             label2.TabIndex = 12;
             label2.Text = "Tổng Sản Phẩm";
             // 
@@ -285,7 +312,7 @@
         private Label label4;
         private TextBox txtHetHan;
         private Label label3;
-        private TextBox textBox1;
+        private TextBox txtCountSP;
         private Label label2;
         private ComboBox cboLoaiSP;
         private Label label6;
@@ -302,5 +329,7 @@
         private DataGridViewTextBoxColumn sOLUONGTONDataGridViewTextBoxColumn;
         private BindingSource vTONKHOBindingSource;
         private Button button1;
+        private Button btnTimKiem;
+        private TextBox txtTimKiem;
     }
 }
