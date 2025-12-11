@@ -12,7 +12,6 @@ namespace SupplyManagement
         public Form1()
         {
             InitializeComponent();
-
         }
 
         private void Form1_Load1(object? sender, EventArgs e)
@@ -20,7 +19,6 @@ namespace SupplyManagement
             throw new NotImplementedException();
         }
 
-        // constructor nhận user sau khi đăng nhập
         public Form1(TAIKHOAN user) : this()
         {
             _user = user;
@@ -84,7 +82,7 @@ namespace SupplyManagement
 
         private void button2_Click(object sender, EventArgs e)
         {
-            LoadUserControl(new HoaDonXuat(_user));
+            return;
         }
     }
 }

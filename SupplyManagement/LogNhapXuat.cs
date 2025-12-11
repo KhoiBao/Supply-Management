@@ -18,8 +18,8 @@ namespace SupplyManagement
             InitializeComponent();
 
             this.Load += LogNhapXuat_Load;
-            
-            btnFilter.Click += btnFilter_Click; 
+
+            btnFilter.Click += btnFilter_Click;
 
             SetupGrids();
         }
@@ -72,40 +72,16 @@ namespace SupplyManagement
                         GhiChu = ct.GHICHU
                     })
                     .ToList();
-
-                // 2. Gán dữ liệu cho bảng Xuất (dgvXuat)
-                dgvXuat.DataSource = loadXuatTask.Result
-                    .Select(ct => new
-                    {
-                        NgayLap = ct.MAHDNavigation.NGAYLAP,
-                        MaPhieu = ct.MAHD,
-                        TenKH = ct.MAHDNavigation.NGUOIMUA != null ? ct.MAHDNavigation.NGUOIMUA.HOTEN : "Khách lẻ",
-                        MaSP = ct.MASP,
-                        TenSP = ct.MASPNavigation.TENSP,
-                        SLXuat = ct.SOLUONG,
-                        DonGiaXuat = ct.DONGIA
-                    })
-                    .ToList();
-
-                // Cấu hình hiển thị DataGridView
                 UpdateGridHeaders(dgvNhap, "Nhap");
-                UpdateGridHeaders(dgvXuat, "Xuat");
-
-                if (tabControl1 != null && tabControl1.TabPages.Count >= 2)
-                {
-                    tabControl1.TabPages[0].Text = $"Danh sách hóa đơn nhập (Tổng: {dgvNhap.RowCount})";
-                    tabControl1.TabPages[1].Text = $"Danh sách hóa đơn xuất (Tổng: {dgvXuat.RowCount})";
-                }
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Lỗi tải Log: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-            finally
-            {
-                this.Cursor = Cursors.Default;
+                MessageBox.Show($"Lỗi tải dữ liệu nhập: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+
+
 
         private void SetupGrids()
         {
@@ -115,12 +91,7 @@ namespace SupplyManagement
                 dgvNhap.ReadOnly = true;
                 dgvNhap.AllowUserToAddRows = false;
             }
-            if (dgvXuat != null)
-            {
-                dgvXuat.AutoGenerateColumns = true;
-                dgvXuat.ReadOnly = true;
-                dgvXuat.AllowUserToAddRows = false;
-            }
+            
         }
 
         private void UpdateGridHeaders(DataGridView dgv, string type)
@@ -146,25 +117,8 @@ namespace SupplyManagement
                 dgv.Columns["SLNhap"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
                 dgv.Columns["DonGiaNhap"].DefaultCellStyle.Format = "N0";
             }
-            else if (type == "Xuat")
-            {
-                dgv.Columns["NgayLap"].HeaderText = "Ngày Bán";
-                dgv.Columns["MaPhieu"].HeaderText = "Mã HD Bán";
-                dgv.Columns["TenKH"].HeaderText = "Khách Hàng";
-                dgv.Columns["MaSP"].HeaderText = "Mã SP";
-                dgv.Columns["TenSP"].HeaderText = "Tên Sản Phẩm";
-                dgv.Columns["SLXuat"].HeaderText = "Số Lượng Bán";
-                dgv.Columns["DonGiaXuat"].HeaderText = "Đơn Giá Bán";
-
-                if (dgv.Columns.Contains("SLXuat"))
-                {
-                    dgv.Columns["SLXuat"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
-                }
-                if (dgv.Columns.Contains("DonGiaXuat"))
-                {
-                    dgv.Columns["DonGiaXuat"].DefaultCellStyle.Format = "N0";
-                }
-            }
+            
         }
+
     }
 }

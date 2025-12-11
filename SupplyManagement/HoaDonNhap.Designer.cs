@@ -46,6 +46,7 @@
             ((System.ComponentModel.ISupportInitialize)dgvChiTiet).BeginInit();
             ((System.ComponentModel.ISupportInitialize)cHITIETHDNHAPBindingSource).BeginInit();
             panel1.SuspendLayout();
+            groupBox1.SuspendLayout();
             panel2.SuspendLayout();
             SuspendLayout();
             // 
@@ -60,9 +61,9 @@
             // 
             // txtMaHDNhap
             // 
-            txtMaHDNhap.Location = new Point(197, 55);
+            txtMaHDNhap.Location = new Point(773, 84);
             txtMaHDNhap.Name = "txtMaHDNhap";
-            txtMaHDNhap.Size = new Size(100, 23);
+            txtMaHDNhap.Size = new Size(113, 23);
             txtMaHDNhap.TabIndex = 1;
             // 
             // dgvChiTiet
@@ -80,7 +81,7 @@
             // 
             // dateTimePicker1
             // 
-            dateTimePicker1.Location = new Point(197, 22);
+            dateTimePicker1.Location = new Point(737, 21);
             dateTimePicker1.Name = "dateTimePicker1";
             dateTimePicker1.Size = new Size(200, 23);
             dateTimePicker1.TabIndex = 3;
@@ -90,7 +91,7 @@
             cbNCC.FormattingEnabled = true;
             cbNCC.Location = new Point(197, 92);
             cbNCC.Name = "cbNCC";
-            cbNCC.Size = new Size(475, 23);
+            cbNCC.Size = new Size(281, 23);
             cbNCC.TabIndex = 4;
             // 
             // btnRemoveRow
@@ -115,7 +116,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(79, 20);
+            label1.Location = new Point(619, 19);
             label1.Name = "label1";
             label1.Size = new Size(112, 25);
             label1.TabIndex = 7;
@@ -126,7 +127,7 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(46, 55);
+            label2.Location = new Point(619, 84);
             label2.Name = "label2";
             label2.Size = new Size(148, 25);
             label2.TabIndex = 8;
@@ -134,9 +135,7 @@
             // 
             // panel1
             // 
-            panel1.Controls.Add(label3);
             panel1.Controls.Add(cbNCC);
-            panel1.Controls.Add(label1);
             panel1.Controls.Add(groupBox1);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
@@ -148,7 +147,7 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(51, 87);
+            label3.Location = new Point(24, 84);
             label3.Name = "label3";
             label3.Size = new Size(140, 25);
             label3.TabIndex = 12;
@@ -156,6 +155,11 @@
             // 
             // groupBox1
             // 
+            groupBox1.Controls.Add(label3);
+            groupBox1.Controls.Add(dateTimePicker1);
+            groupBox1.Controls.Add(label2);
+            groupBox1.Controls.Add(txtMaHDNhap);
+            groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(27, 3);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(957, 123);
@@ -178,9 +182,6 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(label2);
-            Controls.Add(dateTimePicker1);
-            Controls.Add(txtMaHDNhap);
             Controls.Add(panel2);
             Controls.Add(panel1);
             Name = "HoaDonNhap";
@@ -188,10 +189,10 @@
             ((System.ComponentModel.ISupportInitialize)dgvChiTiet).EndInit();
             ((System.ComponentModel.ISupportInitialize)cHITIETHDNHAPBindingSource).EndInit();
             panel1.ResumeLayout(false);
-            panel1.PerformLayout();
+            groupBox1.ResumeLayout(false);
+            groupBox1.PerformLayout();
             panel2.ResumeLayout(false);
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion

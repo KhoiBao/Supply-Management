@@ -160,7 +160,7 @@
             // 
             // panel2
             // 
-            panel2.BackColor = Color.LightCyan;
+            panel2.BackColor = Color.Transparent;
             panel2.Controls.Add(btnTimKiem);
             panel2.Controls.Add(txtTimKiem);
             panel2.Controls.Add(cboLoaiSP);
@@ -174,15 +174,17 @@
             // 
             // btnTimKiem
             // 
-            btnTimKiem.Location = new Point(731, 130);
+            btnTimKiem.Location = new Point(731, 131);
             btnTimKiem.Name = "btnTimKiem";
             btnTimKiem.Size = new Size(75, 23);
             btnTimKiem.TabIndex = 17;
             btnTimKiem.Text = "Tìm";
             btnTimKiem.UseVisualStyleBackColor = true;
+            btnTimKiem.Click += btnTimKiem_Click_1;
             // 
             // txtTimKiem
             // 
+            txtTimKiem.BackColor = Color.White;
             txtTimKiem.Location = new Point(812, 131);
             txtTimKiem.Name = "txtTimKiem";
             txtTimKiem.Size = new Size(299, 23);
@@ -191,7 +193,7 @@
             // cboLoaiSP
             // 
             cboLoaiSP.FormattingEnabled = true;
-            cboLoaiSP.Location = new Point(487, 130);
+            cboLoaiSP.Location = new Point(836, 67);
             cboLoaiSP.Name = "cboLoaiSP";
             cboLoaiSP.Size = new Size(189, 23);
             cboLoaiSP.TabIndex = 15;
@@ -199,7 +201,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(396, 133);
+            label6.Location = new Point(745, 70);
             label6.Name = "label6";
             label6.Size = new Size(85, 15);
             label6.TabIndex = 14;
@@ -216,13 +218,13 @@
             groupBox1.Controls.Add(label2);
             groupBox1.Location = new Point(6, 3);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(384, 156);
+            groupBox1.Size = new Size(491, 156);
             groupBox1.TabIndex = 12;
             groupBox1.TabStop = false;
             // 
             // button1
             // 
-            button1.Location = new Point(287, 84);
+            button1.Location = new Point(377, 82);
             button1.Name = "button1";
             button1.Size = new Size(84, 44);
             button1.TabIndex = 18;
@@ -232,7 +234,8 @@
             // 
             // txtHetHang
             // 
-            txtHetHang.Location = new Point(181, 117);
+            txtHetHang.BackColor = Color.White;
+            txtHetHang.Location = new Point(246, 115);
             txtHetHang.Name = "txtHetHang";
             txtHetHang.ReadOnly = true;
             txtHetHang.Size = new Size(100, 23);
@@ -241,17 +244,18 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.Red;
-            label4.Location = new Point(117, 122);
+            label4.Location = new Point(160, 117);
             label4.Name = "label4";
-            label4.Size = new Size(58, 15);
+            label4.Size = new Size(80, 21);
             label4.TabIndex = 16;
             label4.Text = "Hết hàng";
             // 
             // txtHetHan
             // 
-            txtHetHan.Location = new Point(181, 64);
+            txtHetHan.BackColor = Color.White;
+            txtHetHan.Location = new Point(246, 72);
             txtHetHan.Name = "txtHetHan";
             txtHetHan.ReadOnly = true;
             txtHetHan.Size = new Size(100, 23);
@@ -260,17 +264,18 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.Red;
             label3.Location = new Point(22, 72);
             label3.Name = "label3";
-            label3.Size = new Size(157, 15);
+            label3.Size = new Size(218, 21);
             label3.TabIndex = 14;
             label3.Text = "Sản Phẩm Hết Hạn sử dụng";
             // 
             // txtCountSP
             // 
-            txtCountSP.Location = new Point(181, 14);
+            txtCountSP.BackColor = Color.White;
+            txtCountSP.Location = new Point(246, 25);
             txtCountSP.Name = "txtCountSP";
             txtCountSP.ReadOnly = true;
             txtCountSP.Size = new Size(100, 23);
@@ -279,10 +284,10 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI Black", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(75, 22);
+            label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Location = new Point(111, 27);
             label2.Name = "label2";
-            label2.Size = new Size(100, 15);
+            label2.Size = new Size(129, 21);
             label2.TabIndex = 12;
             label2.Text = "Tổng Sản Phẩm";
             // 

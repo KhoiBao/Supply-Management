@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
+            lblWelcome = new Label();
             btnExit = new Button();
             btnLogNhap = new Button();
             btnSP = new Button();
@@ -40,6 +41,7 @@
             // 
             // panel1
             // 
+            panel1.Controls.Add(lblWelcome);
             panel1.Controls.Add(btnExit);
             panel1.Controls.Add(btnLogNhap);
             panel1.Controls.Add(btnSP);
@@ -50,6 +52,15 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(169, 613);
             panel1.TabIndex = 0;
+            // 
+            // lblWelcome
+            // 
+            lblWelcome.AutoSize = true;
+            lblWelcome.Location = new Point(18, 15);
+            lblWelcome.Name = "lblWelcome";
+            lblWelcome.Size = new Size(38, 15);
+            lblWelcome.TabIndex = 5;
+            lblWelcome.Text = "label1";
             // 
             // btnExit
             // 
@@ -63,9 +74,9 @@
             // 
             // btnLogNhap
             // 
-            btnLogNhap.Location = new Point(30, 391);
+            btnLogNhap.Location = new Point(18, 378);
             btnLogNhap.Name = "btnLogNhap";
-            btnLogNhap.Size = new Size(101, 60);
+            btnLogNhap.Size = new Size(134, 60);
             btnLogNhap.TabIndex = 3;
             btnLogNhap.Text = "Lịch sử nhập/ xuất hàng";
             btnLogNhap.UseVisualStyleBackColor = true;
@@ -73,9 +84,9 @@
             // 
             // btnSP
             // 
-            btnSP.Location = new Point(30, 51);
+            btnSP.Location = new Point(18, 51);
             btnSP.Name = "btnSP";
-            btnSP.Size = new Size(101, 60);
+            btnSP.Size = new Size(134, 60);
             btnSP.TabIndex = 0;
             btnSP.Text = "Danh Sách Sản Phẩm";
             btnSP.UseVisualStyleBackColor = true;
@@ -83,19 +94,18 @@
             // 
             // button2
             // 
-            button2.Location = new Point(30, 265);
+            button2.Location = new Point(18, 265);
             button2.Name = "button2";
-            button2.Size = new Size(101, 60);
+            button2.Size = new Size(134, 60);
             button2.TabIndex = 2;
-            button2.Text = "Hóa đơn xuất";
             button2.UseVisualStyleBackColor = true;
             button2.Click += button2_Click;
             // 
             // btnTaoHoaDon
             // 
-            btnTaoHoaDon.Location = new Point(30, 156);
+            btnTaoHoaDon.Location = new Point(18, 156);
             btnTaoHoaDon.Name = "btnTaoHoaDon";
-            btnTaoHoaDon.Size = new Size(101, 60);
+            btnTaoHoaDon.Size = new Size(134, 60);
             btnTaoHoaDon.TabIndex = 1;
             btnTaoHoaDon.Text = "Hóa đơn Nhập";
             btnTaoHoaDon.UseVisualStyleBackColor = true;
@@ -120,6 +130,7 @@
             Name = "Form1";
             Text = "Form1";
             panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -131,7 +142,7 @@
         private Button btnLogNhap;
         private Button button2;
         private Button btnTaoHoaDon;
-        private Label lblWelcome;
         private Button btnExit;
+        private Label lblWelcome;
     }
 }

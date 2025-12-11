@@ -28,92 +28,54 @@
         /// </summary>
         private void InitializeComponent()
         {
-            tabControl1 = new TabControl();
-            tabPage1 = new TabPage();
-            label2 = new Label();
-            label1 = new Label();
-            btnFilter = new Button();
             dtpToDate = new DateTimePicker();
+            btnFilter = new Button();
+            label1 = new Label();
+            label2 = new Label();
             dtpFromDate = new DateTimePicker();
             dgvNhap = new DataGridView();
-            tabPage2 = new TabPage();
-            dgvXuat = new DataGridView();
-            label3 = new Label();
-            label4 = new Label();
-            button1 = new Button();
-            dtpToDate2 = new DateTimePicker();
-            dtpFromDate2 = new DateTimePicker();
-            tabControl1.SuspendLayout();
-            tabPage1.SuspendLayout();
+            panel1 = new Panel();
             ((System.ComponentModel.ISupportInitialize)dgvNhap).BeginInit();
-            tabPage2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvXuat).BeginInit();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
-            // tabControl1
+            // dtpToDate
             // 
-            tabControl1.Controls.Add(tabPage1);
-            tabControl1.Controls.Add(tabPage2);
-            tabControl1.Dock = DockStyle.Fill;
-            tabControl1.Location = new Point(0, 0);
-            tabControl1.Name = "tabControl1";
-            tabControl1.SelectedIndex = 0;
-            tabControl1.Size = new Size(1072, 513);
-            tabControl1.TabIndex = 0;
-            // 
-            // tabPage1
-            // 
-            tabPage1.Controls.Add(label2);
-            tabPage1.Controls.Add(label1);
-            tabPage1.Controls.Add(btnFilter);
-            tabPage1.Controls.Add(dtpToDate);
-            tabPage1.Controls.Add(dtpFromDate);
-            tabPage1.Controls.Add(dgvNhap);
-            tabPage1.Location = new Point(4, 24);
-            tabPage1.Name = "tabPage1";
-            tabPage1.Padding = new Padding(3);
-            tabPage1.Size = new Size(1064, 485);
-            tabPage1.TabIndex = 0;
-            tabPage1.Text = "Danh sách hóa đơn nhập";
-            tabPage1.UseVisualStyleBackColor = true;
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(741, 110);
-            label2.Name = "label2";
-            label2.Size = new Size(28, 15);
-            label2.TabIndex = 5;
-            label2.Text = "Đến";
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(741, 24);
-            label1.Name = "label1";
-            label1.Size = new Size(21, 15);
-            label1.TabIndex = 4;
-            label1.Text = "Từ";
+            dtpToDate.Location = new Point(723, 185);
+            dtpToDate.Name = "dtpToDate";
+            dtpToDate.Size = new Size(200, 23);
+            dtpToDate.TabIndex = 2;
             // 
             // btnFilter
             // 
-            btnFilter.Location = new Point(741, 180);
+            btnFilter.Location = new Point(696, 242);
             btnFilter.Name = "btnFilter";
             btnFilter.Size = new Size(75, 23);
             btnFilter.TabIndex = 3;
             btnFilter.Text = "Lọc";
             btnFilter.UseVisualStyleBackColor = true;
             // 
-            // dtpToDate
+            // label1
             // 
-            dtpToDate.Location = new Point(775, 110);
-            dtpToDate.Name = "dtpToDate";
-            dtpToDate.Size = new Size(200, 23);
-            dtpToDate.TabIndex = 2;
+            label1.AutoSize = true;
+            label1.Location = new Point(696, 134);
+            label1.Name = "label1";
+            label1.Size = new Size(21, 15);
+            label1.TabIndex = 4;
+            label1.Text = "Từ";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(689, 191);
+            label2.Name = "label2";
+            label2.Size = new Size(28, 15);
+            label2.TabIndex = 5;
+            label2.Text = "Đến";
             // 
             // dtpFromDate
             // 
-            dtpFromDate.Location = new Point(775, 18);
+            dtpFromDate.Location = new Point(723, 128);
             dtpFromDate.Name = "dtpFromDate";
             dtpFromDate.Size = new Size(200, 23);
             dtpFromDate.TabIndex = 1;
@@ -121,109 +83,45 @@
             // dgvNhap
             // 
             dgvNhap.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvNhap.Location = new Point(17, 24);
+            dgvNhap.Location = new Point(22, 21);
             dgvNhap.Name = "dgvNhap";
-            dgvNhap.Size = new Size(703, 397);
-            dgvNhap.TabIndex = 0;
+            dgvNhap.Size = new Size(635, 255);
+            dgvNhap.TabIndex = 1;
             // 
-            // tabPage2
+            // panel1
             // 
-            tabPage2.Controls.Add(label3);
-            tabPage2.Controls.Add(label4);
-            tabPage2.Controls.Add(button1);
-            tabPage2.Controls.Add(dtpToDate2);
-            tabPage2.Controls.Add(dtpFromDate2);
-            tabPage2.Controls.Add(dgvXuat);
-            tabPage2.Location = new Point(4, 24);
-            tabPage2.Name = "tabPage2";
-            tabPage2.Padding = new Padding(3);
-            tabPage2.Size = new Size(1064, 485);
-            tabPage2.TabIndex = 1;
-            tabPage2.Text = "Danh sách hóa đơn xuất";
-            tabPage2.UseVisualStyleBackColor = true;
-            // 
-            // dgvXuat
-            // 
-            dgvXuat.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvXuat.Location = new Point(16, 24);
-            dgvXuat.Name = "dgvXuat";
-            dgvXuat.Size = new Size(703, 397);
-            dgvXuat.TabIndex = 1;
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Location = new Point(733, 144);
-            label3.Name = "label3";
-            label3.Size = new Size(28, 15);
-            label3.TabIndex = 10;
-            label3.Text = "Đến";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(733, 58);
-            label4.Name = "label4";
-            label4.Size = new Size(21, 15);
-            label4.TabIndex = 9;
-            label4.Text = "Từ";
-            // 
-            // button1
-            // 
-            button1.Location = new Point(733, 214);
-            button1.Name = "button1";
-            button1.Size = new Size(75, 23);
-            button1.TabIndex = 8;
-            button1.Text = "Lọc";
-            button1.UseVisualStyleBackColor = true;
-            // 
-            // dtpToDate2
-            // 
-            dtpToDate2.Location = new Point(767, 138);
-            dtpToDate2.Name = "dtpToDate2";
-            dtpToDate2.Size = new Size(200, 23);
-            dtpToDate2.TabIndex = 7;
-            // 
-            // dtpFromDate2
-            // 
-            dtpFromDate2.Location = new Point(767, 52);
-            dtpFromDate2.Name = "dtpFromDate2";
-            dtpFromDate2.Size = new Size(200, 23);
-            dtpFromDate2.TabIndex = 6;
+            panel1.Controls.Add(dtpToDate);
+            panel1.Controls.Add(label2);
+            panel1.Controls.Add(dtpFromDate);
+            panel1.Controls.Add(label1);
+            panel1.Controls.Add(btnFilter);
+            panel1.Dock = DockStyle.Fill;
+            panel1.Location = new Point(0, 0);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1001, 331);
+            panel1.TabIndex = 6;
             // 
             // LogNhapXuat
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(tabControl1);
+            Controls.Add(dgvNhap);
+            Controls.Add(panel1);
             Name = "LogNhapXuat";
-            Size = new Size(1072, 513);
-            tabControl1.ResumeLayout(false);
-            tabPage1.ResumeLayout(false);
-            tabPage1.PerformLayout();
+            Size = new Size(1001, 331);
             ((System.ComponentModel.ISupportInitialize)dgvNhap).EndInit();
-            tabPage2.ResumeLayout(false);
-            tabPage2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvXuat).EndInit();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ResumeLayout(false);
         }
 
         #endregion
-
-        private TabControl tabControl1;
-        private TabPage tabPage1;
-        private DataGridView dgvNhap;
-        private TabPage tabPage2;
-        private DataGridView dgvXuat;
+        private Label label2;
+        private Label label1;
         private Button btnFilter;
         private DateTimePicker dtpToDate;
         private DateTimePicker dtpFromDate;
-        private Label label2;
-        private Label label1;
-        private Label label3;
-        private Label label4;
-        private Button button1;
-        private DateTimePicker dtpToDate2;
-        private DateTimePicker dtpFromDate2;
+        private DataGridView dgvNhap;
+        private Panel panel1;
     }
 }

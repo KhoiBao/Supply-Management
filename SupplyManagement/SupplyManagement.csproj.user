@@ -10,9 +10,6 @@
     <Compile Update="HoaDonNhap.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Update="HoaDonXuat.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
     <Compile Update="ListSP.cs">
       <SubType>UserControl</SubType>
     </Compile>

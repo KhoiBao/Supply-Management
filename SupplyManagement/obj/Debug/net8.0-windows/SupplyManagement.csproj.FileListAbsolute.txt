@@ -124,4 +124,3 @@ K:\Supply-Management\SupplyManagement\bin\Debug\net8.0-windows\SupplyManagement.
 K:\Supply-Management\SupplyManagement\bin\Debug\net8.0-windows\SupplyManagement.pdb
 K:\Supply-Management\SupplyManagement\obj\Debug\net8.0-windows\SupplyManagement.genruntimeconfig.cache
 K:\Supply-Management\SupplyManagement\obj\Debug\net8.0-windows\ref\SupplyManagement.dll
-K:\Supply-Management\SupplyManagement\obj\Debug\net8.0-windows\SupplyManagement.HoaDonXuat.resources

@@ -136,8 +136,12 @@ namespace SupplyManagement
                 cboLoaiSP.DisplayMember = "TENLOAI";
                 cboLoaiSP.ValueMember = "MALOAI";
 
-                cboLoaiSP.SelectedValue = "";
+                // Anti-Nhập cho người dùng :))))
+                cboLoaiSP.DropDownStyle = ComboBoxStyle.DropDownList;
+                cboLoaiSP.SelectedValue = -1;
 
+                // Cơ chế chống lặp gây chồng
+                cboLoaiSP.SelectedIndexChanged -= cboLoaiSP_SelectedIndexChanged;
                 cboLoaiSP.SelectedIndexChanged += cboLoaiSP_SelectedIndexChanged;
             }
             catch (Exception ex)
@@ -150,30 +154,26 @@ namespace SupplyManagement
         {
             if (cboLoaiSP.SelectedValue is string maLoai)
             {
-                // Gọi hàm lọc theo loại SP
                 await LoadSP(maLoai);
             }
         }
 
-        // --- SỬA HÀM DisplayData: Đảm bảo cập nhật txtCountSP ---
         private void DisplayData(List<V_TONKHO> dataToDisplay)
         {
             dgvSP.DataSource = dataToDisplay;
 
-            // Cập nhật tổng số sản phẩm (Kiểm tra Null tránh lỗi nếu control chưa được khởi tạo)
             if (txtCountSP != null)
             {
                 txtCountSP.Text = dataToDisplay.Count.ToString();
             }
         }
 
-        // --- CÁC HÀM KHÁC (Không thay đổi) ---
-        private void panel2_Paint(object sender, PaintEventArgs e)
+        private void button1_Click(object sender, EventArgs e)
         {
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnTimKiem_Click_1(object sender, EventArgs e)
         {
 
         }

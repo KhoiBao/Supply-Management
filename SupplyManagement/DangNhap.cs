@@ -22,6 +22,23 @@ namespace SupplyManagement
         {
             InitializeComponent();
             this.btnLogin.Click += btnLogin_Click;
+            chkShowPassword.CheckedChanged += chkShowPassword_CheckedChanged;
+
+            // Ẩn mật khẩu khi khởi động
+            txtPassword.PasswordChar = '*';
+        }
+        private void chkShowPassword_CheckedChanged(object sender, EventArgs e)
+        {
+            if (chkShowPassword.Checked)
+            {
+                // Hiện mật khẩu
+                txtPassword.PasswordChar = '\0';
+            }
+            else
+            {
+                // Ẩn mật khẩu lại
+                txtPassword.PasswordChar = '●';
+            }
         }
 
         private async void btnLogin_Click(object sender, EventArgs e)
@@ -37,9 +54,7 @@ namespace SupplyManagement
 
             // Tìm tài khoản và load vai trò kèm theo
 
-            var account = await _context.TAIKHOANs
-                .Include(t => t.MAROLENavigation)
-                .FirstOrDefaultAsync(t => t.USERNAME == username && t.PASSWORD == password);
+            var account = await _context.TAIKHOANs.Include(t => t.MAROLENavigation).FirstOrDefaultAsync(t => t.USERNAME == username && t.PASSWORD == password);
 
             if (account == null)
             {
@@ -60,6 +75,11 @@ namespace SupplyManagement
             Form1 main = new Form1(account);
             main.Show();
             this.Hide();
+        }
+
+        private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            MessageBox.Show("Phải chịu!");
         }
     }
 }
