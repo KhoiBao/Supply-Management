@@ -15,6 +15,8 @@ public partial class MiniStoreContext : DbContext
     {
     }
 
+    public virtual DbSet<CHAMCONG> CHAMCONGs { get; set; }
+
     public virtual DbSet<CHITIETHDBAN> CHITIETHDBANs { get; set; }
 
     public virtual DbSet<CHITIETHDNHAP> CHITIETHDNHAPs { get; set; }
@@ -25,13 +27,15 @@ public partial class MiniStoreContext : DbContext
 
     public virtual DbSet<HDNHAP> HDNHAPs { get; set; }
 
+    public virtual DbSet<LICHLAM> LICHLAMs { get; set; }
+
     public virtual DbSet<LOAISANPHAM> LOAISANPHAMs { get; set; }
+
+    public virtual DbSet<LogCTHDNhap> LogCTHDNhaps { get; set; }
 
     public virtual DbSet<NGUOIDUNG> NGUOIDUNGs { get; set; }
 
     public virtual DbSet<NHACUNGCAP> NHACUNGCAPs { get; set; }
-
-    public virtual DbSet<NHAPKHO_LOG> NHAPKHO_LOGs { get; set; }
 
     public virtual DbSet<OTP_LOG> OTP_LOGs { get; set; }
 
@@ -45,13 +49,15 @@ public partial class MiniStoreContext : DbContext
 
     public virtual DbSet<VIEW_ThongKeDoanhThu> VIEW_ThongKeDoanhThus { get; set; }
 
+    public virtual DbSet<V_CONGNO_PHAITRA> V_CONGNO_PHAITRAs { get; set; }
+
+    public virtual DbSet<V_HOADON_CHITIET> V_HOADON_CHITIETs { get; set; }
+
     public virtual DbSet<V_SANPHAM_HSD> V_SANPHAM_HSDs { get; set; }
 
     public virtual DbSet<V_SANPHAM_NHACUNGCAP> V_SANPHAM_NHACUNGCAPs { get; set; }
 
     public virtual DbSet<V_TONKHO> V_TONKHOs { get; set; }
-
-    public virtual DbSet<XUATKHO_LOG> XUATKHO_LOGs { get; set; }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.
@@ -59,11 +65,22 @@ public partial class MiniStoreContext : DbContext
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
+        modelBuilder.Entity<CHAMCONG>(entity =>
+        {
+            entity.HasKey(e => e.MACHAM).HasName("PK__CHAMCONG__F0D58BBCC643398C");
+
+            entity.HasOne(d => d.LICHLAM).WithMany(p => p.CHAMCONGs).HasConstraintName("FK__CHAMCONG__LICHLA__70DDC3D8");
+
+            entity.HasOne(d => d.MANVNavigation).WithMany(p => p.CHAMCONGs)
+                .OnDelete(DeleteBehavior.ClientSetNull)
+                .HasConstraintName("FK__CHAMCONG__MANV__6FE99F9F");
+        });
+
         modelBuilder.Entity<CHITIETHDBAN>(entity =>
         {
             entity.ToTable("CHITIETHDBAN", tb =>
                 {
-                    tb.HasTrigger("trg_AutoLogXuatKho");
+                    tb.HasTrigger("TRG_DeleteEmptyInvoice");
                     tb.HasTrigger("trg_Update_SoLuongBan");
                 });
 
@@ -82,7 +99,8 @@ public partial class MiniStoreContext : DbContext
         {
             entity.ToTable("CHITIETHDNHAP", tb =>
                 {
-                    tb.HasTrigger("trg_AutoLogNhapKho");
+                    tb.HasTrigger("trg_LogNewCTHDNhap");
+                    tb.HasTrigger("trg_TaoCongNoTuChiTietHDNhap");
                     tb.HasTrigger("trg_Update_SoLuongNhap");
                 });
 
@@ -114,7 +132,7 @@ public partial class MiniStoreContext : DbContext
 
         modelBuilder.Entity<HDBAN>(entity =>
         {
-            entity.HasKey(e => e.MAHD).HasName("PK__HDBAN__603F20CEC2940071");
+            entity.HasKey(e => e.MAHD).HasName("PK__HDBAN__603F20CE531CFE76");
 
             entity.ToTable("HDBAN", tb => tb.HasTrigger("trg_CheckRole_HDBAN"));
 
@@ -139,25 +157,34 @@ public partial class MiniStoreContext : DbContext
                 .HasConstraintName("FK_HDNHAP_NHANVIEN");
         });
 
+        modelBuilder.Entity<LICHLAM>(entity =>
+        {
+            entity.HasKey(e => e.MALICH).HasName("PK__LICHLAM__35F24F0EC91056F1");
+
+            entity.HasOne(d => d.NGUOIDUNG).WithMany(p => p.LICHLAMs)
+                .OnDelete(DeleteBehavior.ClientSetNull)
+                .HasConstraintName("FK_LICHLAM_NGUOIDUNG");
+        });
+
+        modelBuilder.Entity<LogCTHDNhap>(entity =>
+        {
+            entity.HasKey(e => e.LogID).HasName("PK__LogCTHDN__5E5499A8859C3DFC");
+
+            entity.Property(e => e.LoggedAt).HasDefaultValueSql("(getdate())");
+        });
+
         modelBuilder.Entity<NGUOIDUNG>(entity =>
         {
-            entity.HasKey(e => e.ID).HasName("PK__NGUOIDUN__3214EC2766DD3A16");
+            entity.HasKey(e => e.ID).HasName("PK__NGUOIDUN__3214EC270879E8B1");
 
             entity.HasOne(d => d.USERNAMENavigation).WithOne(p => p.NGUOIDUNG)
                 .OnDelete(DeleteBehavior.ClientSetNull)
-                .HasConstraintName("FK_NHANVIEN_TAIKHOAN");
-        });
-
-        modelBuilder.Entity<NHAPKHO_LOG>(entity =>
-        {
-            entity.HasKey(e => e.ID).HasName("PK__NHAPKHO___3214EC27AA93A153");
-
-            entity.Property(e => e.NGAYNHAP).HasDefaultValueSql("(getdate())");
+                .HasConstraintName("FK_NGUOIDUNG_TAIKHOAN");
         });
 
         modelBuilder.Entity<OTP_LOG>(entity =>
         {
-            entity.HasKey(e => e.ID).HasName("PK__OTP_LOG__3214EC27650CD725");
+            entity.HasKey(e => e.ID).HasName("PK__OTP_LOG__3214EC27E772FA94");
 
             entity.Property(e => e.CREATE_AT).HasDefaultValueSql("(getdate())");
 
@@ -192,14 +219,31 @@ public partial class MiniStoreContext : DbContext
 
         modelBuilder.Entity<TAIKHOAN>(entity =>
         {
+            entity.HasKey(e => e.USERNAME).HasName("PK__TAIKHOAN__B15BE12F6DBF8210");
+
             entity.HasOne(d => d.MAROLENavigation).WithMany(p => p.TAIKHOANs)
                 .OnDelete(DeleteBehavior.ClientSetNull)
                 .HasConstraintName("FK_TAIKHOAN_VAITRO");
         });
 
+        modelBuilder.Entity<VAITRO>(entity =>
+        {
+            entity.HasKey(e => e.MAROLE).HasName("PK__VAITRO__4641D6017FEE47F6");
+        });
+
         modelBuilder.Entity<VIEW_ThongKeDoanhThu>(entity =>
         {
             entity.ToView("VIEW_ThongKeDoanhThu");
+        });
+
+        modelBuilder.Entity<V_CONGNO_PHAITRA>(entity =>
+        {
+            entity.ToView("V_CONGNO_PHAITRA");
+        });
+
+        modelBuilder.Entity<V_HOADON_CHITIET>(entity =>
+        {
+            entity.ToView("V_HOADON_CHITIET");
         });
 
         modelBuilder.Entity<V_SANPHAM_HSD>(entity =>
@@ -215,13 +259,6 @@ public partial class MiniStoreContext : DbContext
         modelBuilder.Entity<V_TONKHO>(entity =>
         {
             entity.ToView("V_TONKHO");
-        });
-
-        modelBuilder.Entity<XUATKHO_LOG>(entity =>
-        {
-            entity.HasKey(e => e.ID).HasName("PK__XUATKHO___3214EC27402ACB6C");
-
-            entity.Property(e => e.NGAYBAN).HasDefaultValueSql("(getdate())");
         });
 
         OnModelCreatingPartial(modelBuilder);

@@ -54,9 +54,8 @@ namespace SupplyManagement
                 this.Cursor = Cursors.WaitCursor;
 
                 var loadNhapTask = _logic.GetLogNhap(fromDate, toDate);
-                var loadXuatTask = _logic.GetLogXuat(fromDate, toDate);
 
-                await Task.WhenAll(loadNhapTask, loadXuatTask);
+                await Task.WhenAll(loadNhapTask);
 
                 // 1. Gán dữ liệu cho bảng Nhập (dgvNhap)
                 dgvNhap.DataSource = loadNhapTask.Result
@@ -79,8 +78,6 @@ namespace SupplyManagement
                 MessageBox.Show($"Lỗi tải dữ liệu nhập: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-
-
 
 
         private void SetupGrids()

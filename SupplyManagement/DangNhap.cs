@@ -62,7 +62,7 @@ namespace SupplyManagement
                 return;
             }
 
-            if (account.TRANGTHAI?.ToUpper() == "KHOA")
+            else if (account.TRANGTHAI?.ToString() == "Khóa") // TRANGTHAI.TOSTRING() is the correct answer to see whether account is locked
             {
                 MessageBox.Show("Tài khoản này đã bị khóa!");
                 return;

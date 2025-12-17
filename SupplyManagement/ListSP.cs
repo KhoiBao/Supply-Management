@@ -28,6 +28,7 @@ namespace SupplyManagement
             // Vui lòng kiểm tra tên: txtTimKiem và btnTimKiem trong Designer
             btnTimKiem.Click += btnTimKiem_Click;
             txtTimKiem.KeyDown += txtTimKiem_KeyDown;
+            btnViewListHSD.Click += btnViewListHSD_Click;
         }
 
         private async void ListSP_Load(object? sender, EventArgs e)
@@ -118,7 +119,7 @@ namespace SupplyManagement
                 txtHetHan.Text = hetHanCount.ToString();
                 txtHetHang.Text = hetHangCount.ToString();
 
-                button1.Visible = hetHanCount > 0 || hetHangCount > 0;
+                btnViewListHSD.Visible = hetHanCount > 0 || hetHangCount > 0;
             }
             catch (Exception ex)
             {
@@ -168,10 +169,11 @@ namespace SupplyManagement
             }
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private async void btnViewListHSD_Click(object sender, EventArgs e)
         {
-
+            
         }
+        
 
         private void btnTimKiem_Click_1(object sender, EventArgs e)
         {

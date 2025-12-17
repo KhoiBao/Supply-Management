@@ -26,8 +26,6 @@ namespace SupplyManagement
 
         private void Form1_Load(object? sender, EventArgs e)
         {
-            lblWelcome.Text = $"Xin chào, {_user.USERNAME} ({_user.MAROLENavigation.MOTA})";
-
             ApplyPermission();
 
             LoadUserControl(new ListSP());
@@ -57,7 +55,6 @@ namespace SupplyManagement
             switch (_user.MAROLE)
             {
                 case "ADMIN":
-                    // full quyền
                     break;
 
                 case "NHANVIEN":
@@ -80,9 +77,20 @@ namespace SupplyManagement
             this.Close();
         }
 
-        private void button2_Click(object sender, EventArgs e)
+        private void btnLogOut_Click(object sender, EventArgs e)
         {
-            return;
+            DialogResult dialog = MessageBox.Show("Bạn có chắc muốn đăng xuất không?","Xác nhận Đăng xuất",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+
+            if (dialog == DialogResult.Yes)
+            {
+                // Bước 2: Khởi tạo Form Đăng nhập mới
+                DangNhap loginForm = new DangNhap();
+
+                // Bước 3: Hiển thị Form Đăng nhập
+                loginForm.Show();
+
+                this.Close();
+            }
         }
     }
 }

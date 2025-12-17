@@ -48,7 +48,7 @@
             cboLoaiSP = new ComboBox();
             label6 = new Label();
             groupBox1 = new GroupBox();
-            button1 = new Button();
+            btnViewListHSD = new Button();
             txtHetHang = new TextBox();
             label4 = new Label();
             txtHetHan = new TextBox();
@@ -174,7 +174,7 @@
             // 
             // btnTimKiem
             // 
-            btnTimKiem.Location = new Point(731, 131);
+            btnTimKiem.Location = new Point(731, 122);
             btnTimKiem.Name = "btnTimKiem";
             btnTimKiem.Size = new Size(75, 23);
             btnTimKiem.TabIndex = 17;
@@ -185,7 +185,7 @@
             // txtTimKiem
             // 
             txtTimKiem.BackColor = Color.White;
-            txtTimKiem.Location = new Point(812, 131);
+            txtTimKiem.Location = new Point(812, 122);
             txtTimKiem.Name = "txtTimKiem";
             txtTimKiem.Size = new Size(299, 23);
             txtTimKiem.TabIndex = 16;
@@ -209,7 +209,7 @@
             // 
             // groupBox1
             // 
-            groupBox1.Controls.Add(button1);
+            groupBox1.Controls.Add(btnViewListHSD);
             groupBox1.Controls.Add(txtHetHang);
             groupBox1.Controls.Add(label4);
             groupBox1.Controls.Add(txtHetHan);
@@ -222,15 +222,15 @@
             groupBox1.TabIndex = 12;
             groupBox1.TabStop = false;
             // 
-            // button1
+            // btnViewListHSD
             // 
-            button1.Location = new Point(377, 82);
-            button1.Name = "button1";
-            button1.Size = new Size(84, 44);
-            button1.TabIndex = 18;
-            button1.Text = "Xem Danh Sách";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
+            btnViewListHSD.Location = new Point(377, 82);
+            btnViewListHSD.Name = "btnViewListHSD";
+            btnViewListHSD.Size = new Size(84, 44);
+            btnViewListHSD.TabIndex = 18;
+            btnViewListHSD.Text = "Xem Danh Sách";
+            btnViewListHSD.UseVisualStyleBackColor = true;
+            btnViewListHSD.Click += btnViewListHSD_Click;
             // 
             // txtHetHang
             // 
@@ -333,7 +333,7 @@
         private DataGridViewTextBoxColumn sOLUONGBANDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn sOLUONGTONDataGridViewTextBoxColumn;
         private BindingSource vTONKHOBindingSource;
-        private Button button1;
+        private Button btnViewListHSD;
         private Button btnTimKiem;
         private TextBox txtTimKiem;
     }

@@ -45,6 +45,8 @@ public partial class SANPHAM
     [StringLength(100)]
     public string? GHICHU { get; set; }
 
+    public byte[]? BARCODE_IMAGE { get; set; }
+
     [InverseProperty("MASPNavigation")]
     public virtual ICollection<CHITIETHDBAN> CHITIETHDBANs { get; set; } = new List<CHITIETHDBAN>();
 

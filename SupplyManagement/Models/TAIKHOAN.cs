@@ -7,7 +7,7 @@ using Microsoft.EntityFrameworkCore;
 namespace SupplyManagement.Models;
 
 [Table("TAIKHOAN")]
-[Index("EMAIL", Name = "UQ__TAIKHOAN__161CF72466AC9041", IsUnique = true)]
+[Index("EMAIL", Name = "UQ__TAIKHOAN__161CF7241D25B66E", IsUnique = true)]
 public partial class TAIKHOAN
 {
     [Key]

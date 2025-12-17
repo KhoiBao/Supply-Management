@@ -88,32 +88,18 @@ namespace SupplyManagement
                     .ToListAsync();
             }
         }
-        public async Task<List<CHITIETHDBAN>> GetLogXuat(DateTime? fromDate, DateTime? toDate)
-        {
-            using (var context = new MiniStoreContext())
-            {
-                IQueryable<CHITIETHDBAN> query = context.CHITIETHDBANs
-                    .Include(ct => ct.MAHDNavigation)
-                    .Include(ct => ct.MAHDNavigation.NGUOIMUA) // <<< THÊM DÒNG NÀY
-                    .Include(ct => ct.MASPNavigation)
-                    .AsNoTracking();
+        //public async Task<List<V_TONKHO>> GetListHSD(int days)
+        //{
+        //    using (var context = new MiniStoreContext())
+        //    {
+        //        // Gọi Stored Procedure để lấy danh sách sản phẩm sắp hết hạn
+        //        var hetHanProducts = await context.Database
+        //            .SqlQueryRaw<V_TONKHO>("EXEC usp_SanPhamSapHetHan @NgayHetHan = {0}", days)
+        //            .ToListAsync();
 
-                if (fromDate.HasValue)
-                {
-                    query = query.Where(ct => ct.MAHDNavigation.NGAYLAP.Date >= fromDate.Value.Date);
-                }
-
-                if (toDate.HasValue)
-                {
-                    var endOfDay = toDate.Value.Date.AddDays(1);
-                    query = query.Where(ct => ct.MAHDNavigation.NGAYLAP < endOfDay);
-                }
-
-                return await query
-                    .OrderByDescending(ct => ct.MAHDNavigation.NGAYLAP)
-                    .ToListAsync();
-            }
-        }
+        //        return hetHanProducts;
+        //    }
+        //}
     }
 }
 
